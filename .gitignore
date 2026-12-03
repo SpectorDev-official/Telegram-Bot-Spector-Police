@@ -1,0 +1,11 @@
+.env
+start_bot.sh
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+*.log.*
+*.prev
+*.bak
+*.egg-info/
+.DS_Store

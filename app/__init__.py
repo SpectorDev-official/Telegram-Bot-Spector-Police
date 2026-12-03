@@ -1,0 +1,1 @@
+"""SpectorPoliceBot application package."""
